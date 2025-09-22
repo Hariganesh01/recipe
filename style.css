@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body{
+    background-color:hsl(30, 54%, 90%);
+}
+
+.main-container{
+    margin: 100px 0 ;
+    width: 550px;
+    justify-self: center;
+    height:fit-content;
+    background-color:hsl(330, 100%, 98%);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.main-image img{
+    border-radius: 10px
+}
+
+.content{
+    font-family:'Young Serif';
+    font-size:x-large;
+    padding: 5px;
+}
+
+.content .sub-content{
+    margin-top: 5px;
+    font-family: 'Outfit';
+    font-size:small;
+    font-weight:300;
+}
+
+.prepration{
+    border-radius: 10px;
+    font-family:'Outfit';
+    margin: 5px;
+    padding: 20px;
+    background-color:hsla(332, 76%, 93%, 0.441);
+}
+
+.prepration p {
+    font-size: large;
+    color: hsl(24, 5%, 18%);
+}
+
+.prepration li{
+    margin-left: 10px;
+    padding: 10px;
+    color: hsl(24, 5%, 18%);
+}
+
+.ingredients{
+    font-family: 'Outfit';
+    font-weight: 300;
+    padding: 20px;
+    margin: 5px;
+    border-bottom: 2px solid #eee;
+}
+
+.ingredients h2{
+    font-family:'Young Serif';
+    color: hsl(14, 45%, 36%);
+}
+
+.ingredients li{
+    padding: 8px;
+    
+}
+
+.Instructrions{
+   
+    padding: 20px;
+    margin: 5px;
+    border-bottom: 2px solid #eee;
+}
+
+.Instructrions h2{
+    font-family:'Young Serif';
+    color: hsl(14, 45%, 36%);
+
+}
+
+li::marker{
+    font-weight: 600;
+    color: hsl(24, 5%, 18%);
+}
+.Instructrions li{
+    padding: 4px;
+    margin: 5px;
+    margin-left: 10px;
+    font-family: 'Outfit';
+    font-weight: 300;
+    color:hsl(24, 5%, 18%);
+   
+}
+
+.nutrition{
+    margin: 5px;
+    padding: 20px;
+}
+
+.nutrition h2{
+    font-family: 'Young Serif';
+    color:hsl(14, 45%, 36%) ;
+    
+}
+
+.nutrition p{
+    margin-top: 8px;
+    font-family: 'Outfit';
+    font-weight: 300;
+}
+
+table{
+    margin-top: 10px;
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Outfit';
+}
+
+td {
+      padding: 10px;
+      border-bottom: 2px solid #eee;
+}
+
+td:last-child {
+      font-weight: bold;
+      color:hsl(14, 45%, 36%);
+    }
